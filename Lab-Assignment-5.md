@@ -11,4 +11,4 @@ Images 2-4: Define functions get_school(), get_grade(), get_check_digit(), verif
 ![Image 5](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%205/Screenshots/Screenshot%20(104).png)
 Image 5: Initiate while loop to run while user input is not ENTER. Obtain user input, a string set to variable card_num.  Call function verify_check_digit() to verify that the string input is valid for all conditions. If valid, prints valid library card, and calls function specifying student's grade and school. If invalid, prints invalid library card and prints the error. 
 
-Source Code:
+Source Code: https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%205/Source%20Code/Lab%20Assignment%20Week%206.py
