@@ -1,4 +1,6 @@
 Problem:
+This program must encode and decode an input string according to the Caesar Cipher.  It should ask the user to enter 1,2, or Q to encode, decode, or quit.  The user will enter a string and a number to shift by. The program must print the encoded/decoded text.
+
 Screenshots:
 ![Image 1](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%206/Screenshots/Screenshot%20(110).png)
 Image 1: Comments and identifying information.
@@ -10,3 +12,5 @@ Image 3: Defines function Decode() - iterates through user string; converts char
 Image 4: Main code: Initiates while loop to run while Again = True. Calls function Print_Menu(). Calls function Get_Input(). If input '1', prompts user for input string, shift value, calls Encode() function. If input '2', prompts user for input string, converts to uppercase, calls function Decode().  If input 'q' or 'Q', breaks loop, Again = False.  
 ![Image 5](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%206/Screenshots/Screenshot%20(114).png)
 Image 5: Sample output.  Displays menu, asks for user input of choice 1, 2, Q. Prompts user for text and shift value. Returns encoded/decoded string. Loops until q is entered. 
+
+Source Code:
