@@ -28,5 +28,5 @@ SAMPLE OUTPUT:
 ![Image 10](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%208/Screenshots/Screenshot%20(136).png)
 ![Image 11](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%208/Screenshots/Screenshot%20(137).png)
 
-SOURCE CODE: 
+SOURCE CODE: [Source Code](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%208/Source%20Code/Assignment%208.py)
 
