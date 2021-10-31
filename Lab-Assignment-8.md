@@ -5,7 +5,7 @@ import math module
 
 
 SCREENSHOTS:
-![Image 1](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%208/Screenshots/Screenshot%20(125).png)
+![Image 1](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%208/Screenshots/Screenshot%20(124)(1).png)
 Image 1: Identifying information, problem, algorithm 
 
 ![Image 2](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%208/Screenshots/Screenshot%20(126).png)
