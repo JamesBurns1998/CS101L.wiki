@@ -18,4 +18,4 @@ Image 4: In Main: Create an instance of Point(), p. Call class method draw() for
 ![Image 5](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%2012/Screenshots/Screenshot%20(188).png)
 Image 5: Sample Output of drawings:
 
-SOURCE CODE: 
+SOURCE CODE: [Link](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%2012/Source%20Code/Lab%20Assignment%2012.py)
