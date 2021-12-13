@@ -14,3 +14,6 @@ Image 2: create method test_total_returns_total_of list() to test total() funcio
 Image 3: Grades.py module, functions for total, average, and median
 
 SOURCE CODE: 
+[Assignment 13 Link](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%2013/Source%20Code/Assignment%20%2013.py)
+[Grades.py Link](https://github.com/JamesBurns1998/CS101L/blob/main/Assignment%2013/Source%20Code/Grades.py)
+
